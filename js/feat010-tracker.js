@@ -1,7 +1,15 @@
 /**
- * OOMBAM FANSITE | FEAT-011 Visitor Accuracy & Page Analytics
- * Developed by: ObsocPH x Ben10 Admins | Maintainer: B9
- * Anonymous browser-based measurement; no Supabase Auth sign-in required.
+ * OOMBAM FANSITE
+ * ------------------------------------------------
+ * Developed by: ObsocPH x Ben10 Admins
+ * Developer / Maintainer: B9
+ * Community: OomBam Society Philippines (OBSocPH)
+ *
+ * Independent, fan-made archive dedicated to
+ * celebrating Oom Eisaya and Bam Saralee.
+ *
+ * © 2026 OomBam Fansite Contributors
+ * ------------------------------------------------
  */
 "use strict";
 (() => {
@@ -12,7 +20,7 @@
     "/bam.html": "bam", "/community.html": "community",
     "/just-the-two-of-us.html": "just-the-two-of-us",
     "/community-guidelines.html": "community-guidelines",
-    "/submission-guidelines.html": "submission-guidelines"
+    "/submission-guidelines.html": "submission-guidelines", "/interview.html": "interview"
   });
   // Exclude QA, Admin Hub (modal), auth callbacks and all non-allowlisted paths.
   if (location.search.includes("access_token=") || location.hash.includes("access_token=")) return;
@@ -30,7 +38,12 @@
   const base = `${config.supabaseUrl}/rest/v1/rpc/`;
   const headers = { apikey: config.supabaseAnonKey, Authorization: `Bearer ${config.supabaseAnonKey}`, "Content-Type": "application/json" };
   const call = async (name, payload, keepalive = false) => {
-    const res = await fetch(base + name, { method: "POST", headers, body: JSON.stringify(payload), keepalive });
+    let requestHeaders = headers;
+    if (pageKey === "interview" && name === "feat011_track_page") {
+      const db = window.OOMBAM_SHARED_SUPABASE_CLIENT;
+      if (db) { const {data,error} = await db.auth.getSession(); if (error) throw error; if (data.session?.access_token) requestHeaders = {...headers, Authorization: `Bearer ${data.session.access_token}`}; }
+    }
+    const res = await fetch(base + name, { method: "POST", headers: requestHeaders, body: JSON.stringify(payload), keepalive });
     if (!res.ok) throw new Error(`FEAT-011 RPC ${name}: ${res.status}`);
     return res.json();
   };
