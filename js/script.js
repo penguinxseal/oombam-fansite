@@ -1068,8 +1068,8 @@
     {
       "key": "november",
       "eyebrow": "NOVEMBER 2026",
-      "title": "November in Frames",
-      "intro": "November captured Oom and Bam in different settings, from Bam's BEAUTRIUM anniversary appearance to their shared moments at the Channel 3 Calendar event. The month ended on a special note as the pair received the Rising Star Award at the ELLE MEN Style Awards 2026 — a milestone worth remembering and a celebration of how far they have come, both individually and together.",
+      "title": "Stars on the Rise",
+      "intro": "From Bam's BEAUTRIUM anniversary appearance to their shared moments at the Channel 3 Calendar event, Oom and Bam gave fans plenty to remember. The month ended on a special note as the pair received the Rising Star Award at the ELLE MEN Style Awards 2026 — a celebration of how far they have come, both individually and together.",
       "image": "assets/images/2026/Nov/OB_Nov2026.webp",
       "alt": "Oom and Bam — November 2026 moments",
       "creditText": "Photo: @oombam_ch3 – Instagram",
