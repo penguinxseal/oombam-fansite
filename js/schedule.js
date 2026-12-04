@@ -5,7 +5,7 @@
  * Developer / Maintainer: B9
  * Community: OomBam Society Philippines (OBSocPH)
  *
- * Independent, fan-made archive dedicated to
+ * Independent, fan‑made archive dedicated to
  * celebrating Oom Eisaya and Bam Saralee.
  *
  * © 2026 OomBam Fansite Contributors
@@ -63,11 +63,13 @@
     let dots='';
     if(el.dataset.public==='true') dots+='<span class="status-dot status-public"></span>';
     if(el.dataset.private==='true') dots+='<span class="status-dot status-private"></span>';
-    if(el.dataset.gifts==='true') dots+='<span class="status-dot status-gifts"></span>';
+    if(el.dataset.gifts==='true'||el.dataset.noGifts==='true') dots+='<span class="status-dot status-gifts"></span>';
     const words=[];
     if(el.dataset.public==='true') words.push('Public / Fan attendance encouraged');
     if(el.dataset.private==='true') words.push('Private Event');
-    if(el.dataset.gifts==='true') words.push('Gifts allowed');
+    if(el.dataset.noGathering==='true') words.push('No post-event gathering');
+    if(el.dataset.noGifts==='true') words.push('No gifts accepted');
+    else if(el.dataset.gifts==='true') words.push('Gifts allowed');
     else if(el.dataset.private==='true'||el.dataset.public==='true') words.push('No gifts accepted');
     return dots+`<span>${words.join(' · ')}</span>`;
   }
