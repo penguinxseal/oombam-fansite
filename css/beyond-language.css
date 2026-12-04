@@ -1,0 +1,14 @@
+/**
+ * OOMBAM FANSITE
+ * ------------------------------------------------
+ * Developed by: ObsocPH x Ben10 Admins
+ * Developer / Maintainer: B9
+ * Community: OomBam Society Philippines (OBSocPH)
+ *
+ * Independent, fan-made archive dedicated to
+ * celebrating Oom Eisaya and Bam Saralee.
+ *
+ * © 2026 OomBam Fansite Contributors
+ * ------------------------------------------------
+ */
+ .page-home .blossoms-beyond-stack{min-width:0;display:grid;gap:14px}.blossoms-beyond{padding:clamp(15px,2vw,24px);border-radius:16px;background:linear-gradient(125deg,#f3e8f1,#f1e5ee);color:#705365;min-width:0}.blossoms-beyond p{margin:0 0 9px;line-height:1.5;font-size:.85rem}.blossoms-beyond .beyond-label{font-size:.7rem;letter-spacing:.22em;font-weight:700;color:#875078}.blossoms-beyond h3{font-size:clamp(1.35rem,2vw,1.85rem);margin:0 0 6px;color:#80365f}.beyond-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid #dcc2d5;padding-top:10px;font-size:.75rem}.beyond-footer a{color:inherit}.beyond-footer #beyond-cta{background:#854568;color:white;text-decoration:none;border-radius:9px;padding:10px 15px;font-weight:700;margin-left:auto;text-align:center}.blossoms-beyond #beyond-exclusive{color:#875078;font-weight:600;min-height:1.5em}.blossoms-beyond #beyond-exclusive.is-member{visibility:hidden}html[data-theme="dark"] .blossoms-beyond{background:linear-gradient(125deg,#30263e,#39242f);color:#f5f2ef}html[data-theme="dark"] .blossoms-beyond h3,html[data-theme="dark"] .blossoms-beyond .beyond-label,html[data-theme="dark"] .blossoms-beyond #beyond-exclusive{color:#e3abc8}html[data-theme="dark"] .beyond-footer{border-color:#665063}@media(max-width:760px){.beyond-footer #beyond-cta{width:100%;margin:0}.blossoms-beyond #beyond-exclusive.is-member{display:none}}
