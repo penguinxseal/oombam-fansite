@@ -58,3 +58,18 @@ html[data-theme=dark] .iv-player,.dark-theme .iv-player{--iv-accent:var(--twilig
  .iv-collapse{border:1px solid var(--iv-border);border-radius:999px;background:var(--iv-card);color:var(--iv-ink);padding:7px 14px;cursor:pointer}
  .iv-main .iv-video-row[hidden]{display:none!important}
 }
+
+/* R4: dedicated mobile playback dialog; desktop gallery remains unchanged. */
+.iv-mobile-player{box-sizing:border-box;position:fixed;inset:0;width:100%;height:100%;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--iv-card);color:var(--iv-ink);overflow:hidden}
+.iv-mobile-player[open]{display:flex;flex-direction:column}
+.iv-mobile-player::backdrop{background:#000}
+.iv-mobile-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;padding-top:max(12px,env(safe-area-inset-top));background:var(--iv-wash);flex:none}
+.iv-mobile-back{font:inherit;color:var(--iv-ink);background:var(--iv-card);border:1px solid var(--iv-border);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer}
+.iv-mobile-content{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;display:flex;flex-direction:column;align-items:center;gap:12px;padding:12px;box-sizing:border-box}
+.iv-mobile-frame{flex:none;width:min(100%,960px);aspect-ratio:16/9;background:#000;margin:auto auto 0}
+.iv-mobile-frame iframe{display:block;width:100%;height:100%;border:0}
+.iv-mobile-info{width:min(100%,960px);margin:0 auto auto;overflow-wrap:anywhere}
+.iv-mobile-info h2{font-size:1.1rem;margin:0 0 4px}.iv-mobile-info p{margin:4px 0}.iv-mobile-info a{font-size:.85rem}.iv-mobile-hint{font-size:.8rem;color:var(--iv-muted)}
+.iv-mobile-player .iv-modal-footer{padding-bottom:max(10px,env(safe-area-inset-bottom))}
+html[data-theme=dark] .iv-mobile-player,.dark-theme .iv-mobile-player{--iv-accent:var(--twilight-accent,#e1adc7);--iv-wash:linear-gradient(120deg,var(--twilight,#30263e),#19191e)}
+@media(orientation:landscape) and (max-height:600px){.iv-mobile-head{padding:4px 12px}.iv-mobile-content{padding:4px 12px;gap:6px}.iv-mobile-frame{width:min(100%,calc((100dvh - 70px) * 16 / 9))}.iv-mobile-info{margin:0 auto}.iv-mobile-hint{display:none}.iv-mobile-player .iv-modal-footer{padding:5px 12px}}
