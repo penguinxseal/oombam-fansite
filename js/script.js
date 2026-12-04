@@ -1066,6 +1066,164 @@
 
   const MOMENTS_MONTHS = [
     {
+      "key": "november",
+      "eyebrow": "NOVEMBER 2026",
+      "title": "November in Frames",
+      "intro": "November captured Oom and Bam in different settings, from Bam's BEAUTRIUM anniversary appearance to their shared moments at the Channel 3 Calendar event. The month ended on a special note as the pair received the Rising Star Award at the ELLE MEN Style Awards 2026 — a milestone worth remembering and a celebration of how far they have come, both individually and together.",
+      "image": "assets/images/2026/Nov/OB_Nov2026.webp",
+      "alt": "Oom and Bam — November 2026 moments",
+      "creditText": "Photo: @oombam_ch3 – Instagram",
+      "creditHref": "https://www.instagram.com/oombam_ch3/",
+      "events": [
+        {
+          "date": "25 Nov",
+          "title": "ELLE MEN Style Awards 2026",
+          "summary": "It was a memorable evening for Oom and Bam at the ELLE MEN Style Awards 2026, where they received the Rising Star 2026 Award. The recognition marked another milestone in their growing careers and gave fans another reason to celebrate how far the pair has come.",
+          "image": "assets/images/2026/Nov/OB_Elle_Awards/OB_Elle%20%281%29.webp",
+          "creditLinks": [
+            {
+              "label": "@oombam_ch3 – Instagram",
+              "href": "https://www.instagram.com/oombam_ch3/"
+            }
+          ],
+          "detail": {
+            "title": "ELLE MEN Style Awards 2026",
+            "eyebrow": "25 NOVEMBER 2026",
+            "narrativeParts": [
+              "It was a memorable evening for Oom and Bam at the ELLE MEN Style Awards 2026, where they received the Rising Star 2026 Award. The recognition marked another milestone in their growing careers and gave fans another reason to celebrate how far the pair has come."
+            ],
+            "creditLinks": [
+              {
+                "label": "@oombam_ch3 – Instagram",
+                "href": "https://www.instagram.com/oombam_ch3/"
+              }
+            ],
+            "galleries": {
+              "pair": [
+                "assets/images/2026/Nov/OB_Elle_Awards/OB_Elle%20%281%29.webp",
+                "assets/images/2026/Nov/OB_Elle_Awards/OB_Elle%20%282%29.webp",
+                "assets/images/2026/Nov/OB_Elle_Awards/OB_Elle%20%283%29.webp",
+                "assets/images/2026/Nov/OB_Elle_Awards/OB_Elle%20%284%29.webp",
+                "assets/images/2026/Nov/OB_Elle_Awards/OB_Elle%20%285%29.webp",
+                "assets/images/2026/Nov/OB_Elle_Awards/OB_Elle%20%286%29.webp",
+                "assets/images/2026/Nov/OB_Elle_Awards/OB_Elle%20%287%29.webp",
+                "assets/images/2026/Nov/OB_Elle_Awards/OB_Elle%20%288%29.webp",
+                "assets/images/2026/Nov/OB_Elle_Awards/OB_Elle%20%289%29.webp",
+                "assets/images/2026/Nov/OB_Elle_Awards/OB_Elle%20%2810%29.webp"
+              ]
+            }
+          }
+        },
+        {
+          "date": "17 Nov",
+          "title": "Channel 3 Calendar 2027",
+          "summary": "As the year drew closer to its end, Oom and Bam took part in Channel 3's annual calendar event at Maleenont Tower. Fans were able to follow the event through Ch3Thailand's Facebook livestream. Although the post-event gathering was cancelled, the occasion remained part of their November journey together.",
+          "image": "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%281%29.webp",
+          "creditLinks": [
+            {
+              "label": "@HyyNov_ – X",
+              "href": "https://x.com/HyyNov_"
+            },
+            {
+              "label": "@oombam_ch3 – Instagram",
+              "href": "https://www.instagram.com/oombam_ch3/"
+            }
+          ],
+          "detail": {
+            "title": "Channel 3 Calendar 2027",
+            "eyebrow": "17 NOVEMBER 2026",
+            "narrativeParts": [
+              "As the year drew closer to its end, Oom and Bam took part in Channel 3's annual calendar event at Maleenont Tower. Fans were able to follow the event through Ch3Thailand's Facebook livestream. Although the post-event gathering was cancelled, the occasion remained part of their November journey together."
+            ],
+            "creditLinks": [
+              {
+                "label": "@HyyNov_ – X",
+                "href": "https://x.com/HyyNov_"
+              },
+              {
+                "label": "@oombam_ch3 – Instagram",
+                "href": "https://www.instagram.com/oombam_ch3/"
+              }
+            ],
+            "galleries": {
+              "pair": [
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%281%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2825%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2828%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2829%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2830%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2831%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2832%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2833%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2834%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2835%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2836%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2837%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2838%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2839%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2840%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2841%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2842%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2843%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2844%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2845%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2846%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2847%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2848%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2849%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2850%29.webp",
+                "assets/images/2026/Nov/OB_CH3_Calendar2027/OB_CH3_Calendar2027%20%2851%29.webp"
+              ]
+            }
+          }
+        },
+        {
+          "date": "06 Nov",
+          "title": "BEAUTRIUM 15th Anniversary (Ultramild)",
+          "summary": "Bam joined BEAUTRIUM's 15th anniversary celebration with Ultramild at Siam Square. The public event marked her first scheduled appearance of the month, giving fans an opportunity to come together and show their support for her individual activities.",
+          "image": "assets/images/2026/Nov/BAM_Beautrium/BAM_BEAUTRIUM%20%281%29.webp",
+          "creditLinks": [
+            {
+              "label": "@HyyNov_ – X",
+              "href": "https://x.com/HyyNov_"
+            },
+            {
+              "label": "@oombam_ch3 – Instagram",
+              "href": "https://www.instagram.com/oombam_ch3/"
+            }
+          ],
+          "detail": {
+            "title": "BEAUTRIUM 15th Anniversary (Ultramild)",
+            "eyebrow": "06 NOVEMBER 2026",
+            "narrativeParts": [
+              "Bam joined BEAUTRIUM's 15th anniversary celebration with Ultramild at Siam Square. The public event marked her first scheduled appearance of the month, giving fans an opportunity to come together and show their support for her individual activities."
+            ],
+            "creditLinks": [
+              {
+                "label": "@HyyNov_ – X",
+                "href": "https://x.com/HyyNov_"
+              },
+              {
+                "label": "@oombam_ch3 – Instagram",
+                "href": "https://www.instagram.com/oombam_ch3/"
+              }
+            ],
+            "galleries": {
+              "bam": [
+                "assets/images/2026/Nov/BAM_Beautrium/BAM_BEAUTRIUM%20%281%29.webp",
+                "assets/images/2026/Nov/BAM_Beautrium/BAM_BEAUTRIUM%20%282%29.webp",
+                "assets/images/2026/Nov/BAM_Beautrium/BAM_BEAUTRIUM%20%283%29.webp",
+                "assets/images/2026/Nov/BAM_Beautrium/BAM_BEAUTRIUM%20%284%29.webp",
+                "assets/images/2026/Nov/BAM_Beautrium/BAM_BEAUTRIUM%20%285%29.webp",
+                "assets/images/2026/Nov/BAM_Beautrium/BAM_BEAUTRIUM%20%286%29.webp",
+                "assets/images/2026/Nov/BAM_Beautrium/BAM_BEAUTRIUM%20%287%29.webp"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
       key: "october",
       eyebrow: "OCTOBER 2026",
       title: "Another Month in Bloom",
