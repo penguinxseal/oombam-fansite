@@ -1,3 +1,17 @@
+/**
+ * OOMBAM FANSITE
+ * ------------------------------------------------
+ * Developed by: ObsocPH x Ben10 Admins
+ * Developer / Maintainer: B9
+ * Community: OomBam Society Philippines (OBSocPH)
+ *
+ * Independent, fan-made archive dedicated to
+ * celebrating Oom Eisaya and Bam Saralee.
+ *
+ * © 2026 OomBam Fansite Contributors
+ * ------------------------------------------------
+ */
+
 "use strict";
 
 (() => {
@@ -165,7 +179,23 @@
     mobile.querySelector(".ob-account-mobile__moderate").hidden = !isAdmin;
   }
 
+  // MNT-004E: navigation hints only; destination access remains server-enforced.
+  function renderMemberNavigation(nextSession) {
+    const member = Boolean(nextSession?.user?.id && !nextSession.user.is_anonymous);
+    document.querySelectorAll('[data-member-nav]').forEach(link => {
+      const icon = link.querySelector('[data-member-nav-icon]');
+      if (!icon) return;
+      if (!icon.dataset.lockMarkup) icon.dataset.lockMarkup = icon.innerHTML;
+      if (member) icon.textContent = '→';
+      else icon.innerHTML = icon.dataset.lockMarkup;
+      const label = link.firstElementChild.textContent;
+      if (member) link.removeAttribute('aria-label');
+      else link.setAttribute('aria-label', `${label} (members only)`);
+    });
+  }
+
   async function sync(nextSession) {
+    renderMemberNavigation(nextSession);
     session = nextSession || null;
     profile = null;
     isAdmin = false;
