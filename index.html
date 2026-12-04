@@ -56,6 +56,16 @@
 @media(max-width:370px){.feat010-online-badge svg{display:none}}
 
 </style>
+<style id="mnt001-r2-calendar-layout">
+/* Calendar-only correction: keep the status and chevron in the same row. */
+body.page-home [data-schedule-page="home"] .upcoming-update-row {grid-template-columns: auto minmax(0,1fr) auto 12px !important;}
+body.page-home [data-schedule-page="home"] .upcoming-update-row > time {grid-column:1;grid-row:1;}
+body.page-home [data-schedule-page="home"] .upcoming-update-row > span:not(.schedule-row-chevron):not(.schedule-today-badge) {grid-column:2;grid-row:1;}
+body.page-home [data-schedule-page="home"] .upcoming-update-row > .schedule-dots {grid-column:3;grid-row:1;}
+body.page-home [data-schedule-page="home"] .upcoming-update-row > .schedule-row-chevron {grid-column:4;grid-row:1;}
+body.page-home [data-schedule-page="home"] .schedule-feature-card:has([data-countdown][hidden]) {grid-template-columns:1fr !important;}
+body.page-home [data-schedule-page="home"] [data-countdown][hidden] {display:none !important;}
+</style>
 </head>
 <body class="ob-global page-home ob-shell-v2" data-active-nav="welcome" data-page-title="Home"><header class="ob-header" id="siteHeader">
 <div class="ob-header__inner">
@@ -324,7 +334,7 @@
 <div class="upcoming-update-row" data-date="2026-11-06" data-gifts="true" data-person="BAM" data-public="true" data-schedule-event="" data-time="16:00" data-title="BEAUTRIUM 15th Anniversary (Ultramild)" data-venue="Siam Square Block K &amp; Walking Street"><time datetime="2026-11-06T16:00:00+07:00">06<br/>NOV</time><span><b>BAM</b> • BEAUTRIUM 15th Anniversary (Ultramild)</span><i class="schedule-dots"><em class="status-dot status-public"></em><em class="status-dot status-gifts"></em></i></div>
 <div class="upcoming-update-row" data-date="2026-11-17" data-gifts="true" data-person="OOMBAM" data-public="true" data-schedule-event="" data-time="16:00" data-title="Channel 3 Calendar 2027 (งานขึ้นปฏิทินช่อง 3 ปี 2570)" data-venue="Maleenont Tower · LIVE: Facebook Ch3Thailand"><time datetime="2026-11-17T16:00:00+07:00">17<br/>NOV</time><span><b>OOMBAM</b> • Channel 3 Calendar 2027<small class="schedule-event-note">Maleenont Tower · LIVE: Facebook Ch3Thailand</small><small class="schedule-event-alert">Notice: Post-event gathering cancelled (17 Nov). Main event not listed as cancelled.</small></span><i class="schedule-dots"><em class="status-dot status-public"></em><em class="status-dot status-gifts"></em></i></div>
 <div class="upcoming-update-row" data-date="2026-11-25" data-person="OOMBAM" data-private="true" data-schedule-event="" data-time="18:00" data-title="ELLE MEN Style Awards 2026" data-venue="Venue not specified"><time datetime="2026-11-25T18:00:00+07:00">25<br/>NOV</time><span><b>OOMBAM</b> • ELLE MEN Style Awards 2026</span><i class="schedule-dots"><em class="status-dot status-private"></em></i></div>
-<template id="schedule-archive-october-2026">
+<!-- October 2026: retained in cumulative Past Events. -->
 <div class="upcoming-update-row" data-date="2026-10-01" data-gifts="true" data-person="BAM" data-public="true" data-schedule-event="" data-time="14:00" data-title="PLEATS PLEASE ISSEY MIYAKE ‘AZURE COLORS’ Pop-up Opening" data-venue="1F, Central Chidlom"><time datetime="2026-10-01T14:00:00+07:00">01<br/>OCT</time><span><b>BAM</b> • PLEATS PLEASE ISSEY MIYAKE “AZURE COLORS” Pop-up</span><i class="schedule-dots"><em class="status-dot status-public"></em><em class="status-dot status-gifts"></em></i></div>
 <div class="upcoming-update-row" data-date="2026-10-08" data-person="BAM" data-private="true" data-schedule-event="" data-time="20:15" data-title="Live Dior Beauty" data-venue="LINE @DIOR BEAUTY"><time datetime="2026-10-08T20:15:00+07:00">08<br/>OCT</time><span><b>BAM</b> • Live Dior Beauty</span><i class="schedule-dots"><em class="status-dot status-private"></em></i></div>
 <div class="upcoming-update-row" data-date="2026-10-10" data-gifts="true" data-person="OOMBAM" data-public="true" data-schedule-event="" data-time="09:00" data-title="Bam’s Heart to Heart Charity Project 2026" data-venue="Anuban Thammasala, Wat Thammongkol, Bangkok"><time datetime="2026-10-10T09:00:00+07:00">10<br/>OCT</time><span><b>OOMBAM</b> • Bam’s Heart to Heart Charity Project 2026</span><i class="schedule-dots"><em class="status-dot status-public"></em><em class="status-dot status-gifts"></em></i></div>
@@ -332,7 +342,6 @@
 <div class="upcoming-update-row" data-date="2026-10-22" data-gifts="true" data-person="OOM" data-public="true" data-schedule-event="" data-title="โปรโมท ละคร เก็บแผ่นดิน" data-venue="Maleenont Tower"><time datetime="2026-10-22">22<br/>OCT</time><span><b>OOM</b> • โปรโมท ละคร เก็บแผ่นดิน • Maleenont Tower</span><i class="schedule-dots"><em class="status-dot status-public"></em><em class="status-dot status-gifts"></em></i></div>
 <div class="upcoming-update-row" data-date="2026-10-22" data-gifts="true" data-person="OOM" data-public="true" data-schedule-event="" data-time="15:00" data-title="Kloset for ELLE Fashion Week" data-venue="River Park, ICONSIAM"><time datetime="2026-10-22T15:00:00+07:00">22<br/>OCT</time><span><b>OOM</b> • Kloset for ELLE Fashion Week • River Park, ICONSIAM</span><i class="schedule-dots"><em class="status-dot status-public"></em><em class="status-dot status-gifts"></em></i></div>
 <div class="upcoming-update-row" data-date="2026-10-26" data-gifts="true" data-person="BAM" data-public="true" data-schedule-event="" data-time="16:00" data-title="EVEANDBOY The reborn SQ1 (Ultra Mild)" data-venue="BTS Skywalk &amp; EVEANDBOY, The Underground, Siam Square One"><time datetime="2026-10-26T16:00:00+07:00">26<br/>OCT</time><span><b>BAM</b> • EVEANDBOY The reborn SQ1 (Ultra Mild)</span><i class="schedule-dots"><em class="status-dot status-public"></em><em class="status-dot status-gifts"></em></i></div>
-</template>
 </div>
 <details class="schedule-past" data-past-events="">
 <summary><span>Past Events</span><span class="schedule-past__meta"><span aria-hidden="true" class="schedule-past__chevron">⌄</span><b data-past-count="">0</b></span></summary>
@@ -714,7 +723,7 @@ Our Memories</h2><nav class="osd-nav"><button class="osd-nav-item is-active" dat
 <script src="js/feat012.js?v=feat012-1"></script>
 <script src="js/home-auth.js?v=feat012-1"></script>
 <script src="js/script.js?v=feat009-20261106"></script>
-<script src="js/schedule.js?v=mnt001-corrected-20261204"></script>
+<script src="js/schedule.js?v=mnt001-r2-20261204"></script>
 <script>document.addEventListener("DOMContentLoaded",function(){var n=document.querySelector("[data-new-story]");if(n){var d=new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Bangkok"}));if(d>=new Date(2026,9,26))n.hidden=true;}});</script>
 <script>
 /* Monthly overview photo fit: scope only July and August; no event gallery changes. */
