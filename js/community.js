@@ -3211,12 +3211,12 @@
               <div><span>Total Visits</span><strong data-visit-total>—</strong></div>
             </div>
             <div class="feat011-controls"><label for="feat011-range">Trend range</label><select id="feat011-range"><option value="7">Last 7 days</option><option value="30">Last 30 days</option></select></div>
-            <div class="feat011-panel"><h4>Visitor trends</h4><div class="feat011-chart" data-trends></div><p class="feat011-legend">■ Visits &nbsp; ■ Page views</p></div>
-            <div class="feat011-panel"><h4>Top public pages (last 30 days)</h4><div data-top-pages></div></div>
-            <p class="obs-admin-stats-note" role="status">Loading analytics…</p>`;
+            <div class="feat011-panel"><h4>Visitor trends</h4><div class="feat011-chart" data-trends></div><p class="feat011-legend"><span class="feat011-key-visits">■</span> Visits &nbsp; <span class="feat011-key-views">■</span> Page views</p></div>
+            <div class="feat011-panel"><h4>Top pages (last 30 days)</h4><div data-top-pages></div></div>
+            <div class="feat011-panel feat013-panel"><h4>Beyond Language · Interview Analytics (last 30 days)</h4><div class="obs-admin-stats feat011-stats feat013-stats"><div><span>Page Views</span><strong data-iv-views>—</strong></div><div><span>Unique Members</span><strong data-iv-members>—</strong></div><div><span>Guest Visits</span><strong data-iv-guests>—</strong></div><div><span>Video Opens</span><strong data-iv-videos>—</strong></div></div><h4>Collection engagement</h4><div data-iv-categories></div><h4>Most opened videos</h4><div data-iv-popular></div><p data-iv-status>Loading interview analytics…</p></div><p class="obs-admin-stats-note" role="status">Loading analytics…</p>`;
           const status = content.querySelector(".obs-admin-stats-note");
           const format = n => Number(n ?? 0).toLocaleString();
-          const names = {home:"Homepage",oom:"Oom",bam:"Bam",community:"Community","just-the-two-of-us":"Just the Two of Us","community-guidelines":"Community Guidelines","submission-guidelines":"Submission Guidelines"};
+          const names = {interview:"More Than Words",home:"Homepage",oom:"Oom",bam:"Bam",community:"Community","just-the-two-of-us":"Just the Two of Us","community-guidelines":"Community Guidelines","submission-guidelines":"Submission Guidelines"};
           const renderTrends = (days, range) => {
             const holder = content.querySelector("[data-trends]");
             if (!holder) return;
@@ -3265,6 +3265,15 @@
               }); top.replaceChildren(list);
             }
             status.textContent = "Visitor tracking started November 10, 2026.";
+            const panel = content.querySelector('.feat013-panel');
+            try {
+              const {data:iv,error:ivError}=await db.rpc('feat013_admin_interviews');
+              if(ivError) throw ivError;
+              if(!panel?.isConnected)return;
+              for(const k of ['views','members','guests','videos']) panel.querySelector(`[data-iv-${k}]`).textContent=format(iv[k]);
+              for(const k of ['categories','popular']) {const holder=panel.querySelector(`[data-iv-${k}]`);const list=document.createElement('ol');list.className='feat011-top-list';for(const item of iv[k]||[]){const li=document.createElement('li');const name=document.createElement('span');name.textContent=item.name;const count=document.createElement('strong');count.textContent=format(item.total);li.append(name,count);list.append(li);}holder.replaceChildren(list);if(!list.children.length)holder.textContent='No engagement recorded yet.';}
+              panel.querySelector('[data-iv-status]').textContent='Video opens are selections, not completed views.';
+            }catch(_){if(panel?.isConnected)panel.querySelector('[data-iv-status]').textContent='Interview analytics unavailable.';}
           } catch (error) {
             if (status) status.textContent = "Unable to load FEAT-011 analytics. Confirm the database migration and admin session.";
             console.error("FEAT-011 analytics:", error);
