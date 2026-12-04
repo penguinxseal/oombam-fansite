@@ -18710,3 +18710,22 @@ body.dark-theme.page-home .story-section {
   .page-home .hero-description { font-size: .9rem; line-height: 1.45; }
   .page-home .hero-hashtags { margin-bottom: 12px; }
 }
+
+
+/* MNT-001-R3: align side-by-side panels; story sets the row height.
+   Preserve the existing stacked phone and touch-tablet layouts. */
+@media (min-width: 901px) and (pointer: fine), (min-width: 1367px) {
+  body.page-home .story-grid { align-items: stretch !important; }
+  body.page-home .story-grid > .story-panel,
+  body.page-home .story-grid > .upcoming-panel { align-self: stretch !important; }
+  body.page-home .story-grid > .upcoming-panel { contain: size; }
+  body.page-home .upcoming-panel > .upcoming-content {
+    box-sizing: border-box;
+    height: 100% !important;
+  }
+  body.page-home .upcoming-content > :not(.upcoming-updates) { flex-shrink: 0; }
+  body.page-home .upcoming-content > .upcoming-updates {
+    flex: 1 1 0 !important;
+    max-height: none !important;
+  }
+}
