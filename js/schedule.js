@@ -24,6 +24,7 @@
     return `${get('year')}-${get('month')}-${get('day')}`;
   };
   const eventInstant = el => new Date(`${el.dataset.date}T${el.dataset.time || '00:00'}:00+07:00`); // Unknown times are sorted by date only; not used for countdown
+  const countdownInstant = el => new Date(`${el.dataset.date}T${el.dataset.time || '12:00'}:00+07:00`);
   const prettyDateTime = el => {
     const d=eventInstant(el);
     const date=new Intl.DateTimeFormat('en-GB',{timeZone:THAI_TZ,day:'2-digit',month:'short',year:'numeric'}).format(d).toUpperCase();
@@ -70,7 +71,7 @@
     if(el.dataset.noGathering==='true') words.push('No post-event gathering');
     if(el.dataset.noGifts==='true') words.push('No gifts accepted');
     else if(el.dataset.gifts==='true') words.push('Gifts allowed');
-    else if(el.dataset.private==='true'||el.dataset.public==='true') words.push('No gifts accepted');
+    else if(el.dataset.date<'2026-12-01' && (el.dataset.private==='true'||el.dataset.public==='true')) words.push('No gifts accepted');
     return dots+`<span>${words.join(' · ')}</span>`;
   }
   function setupHome(){
@@ -84,9 +85,10 @@
     if(stat) stat.innerHTML=statusMarkup(next);
     const render=ms=>{const t=Math.max(0,Math.floor(ms/1000)),d=Math.floor(t/86400),h=Math.floor((t%86400)/3600),m=Math.floor((t%3600)/60),s=t%60; if(out.days)out.days.textContent=pad(d);if(out.hours)out.hours.textContent=pad(h);if(out.minutes)out.minutes.textContent=pad(m);if(out.seconds)out.seconds.textContent=pad(s);};
     const tick=()=>{
-      const today=thaiDateKey(), now=Date.now(), start=eventInstant(next).getTime(), isToday=next.dataset.date===today;
+      const today=thaiDateKey(), now=Date.now(), start=countdownInstant(next).getTime(), isToday=next.dataset.date===today;
       panel.classList.toggle('has-today-event',isToday);
-      if(!next.dataset.time){ if(label) label.textContent=isToday?'EVENT DAY · TIME TBA':'EVENT TIME TO BE ANNOUNCED'; panel.querySelector('[data-countdown]')?.setAttribute('hidden',''); return; }
+      panel.querySelector('[data-countdown]')?.removeAttribute('hidden');
+      if(!next.dataset.time){ if(label) label.textContent=now<start?'TIME TBA · NOON TARGET':'EVENT DAY · TIME TBA'; render(start-now); return; }
       if(isToday){ if(now<start){if(label)label.textContent='STARTS TODAY';render(start-now);} else {if(label)label.textContent='HAPPENING TODAY';render(0);} }
       else {if(label)label.textContent='STARTS IN';render(start-now);}
     };
