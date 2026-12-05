@@ -34,7 +34,7 @@
       { label: "Soundtrack", href: "index.html#media-soundtrack", homeAction: "data-scroll-soundtrack-nav" }
     ] },
     { key: "blossoms", label: "Blossom", href: "community.html", children: [
-      { label: "Beyond Language", href: "interview.html", member: true },
+      { label: "Beyond Language", href: "beyondlanguage.html", member: true },
       { label: "Fan Letters", href: "community.html#letters", member: true },
       { label: "Community Guidelines", href: "community-guidelines.html" },
       { label: "Submission Guidelines", href: "submission-guidelines.html" }
