@@ -20,7 +20,7 @@
     "/bam.html": "bam", "/community.html": "community",
     "/just-the-two-of-us.html": "just-the-two-of-us",
     "/community-guidelines.html": "community-guidelines",
-    "/submission-guidelines.html": "submission-guidelines", "/interview.html": "interview"
+    "/submission-guidelines.html": "submission-guidelines", "/beyondlanguage.html": "interview"
   });
   // Exclude QA, Admin Hub (modal), auth callbacks and all non-allowlisted paths.
   if (location.search.includes("access_token=") || location.hash.includes("access_token=")) return;
