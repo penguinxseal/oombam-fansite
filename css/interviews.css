@@ -58,3 +58,21 @@ html[data-theme=dark] .iv-player,.dark-theme .iv-player{--iv-accent:var(--twilig
  .iv-collapse{border:1px solid var(--iv-border);border-radius:999px;background:var(--iv-card);color:var(--iv-ink);padding:7px 14px;cursor:pointer}
  .iv-main .iv-video-row[hidden]{display:none!important}
 }
+
+/* MNT-005A: collaboration banner; preserve artwork and existing panel alignment. */
+.page-interview .iv-collaboration-banner {
+  width: 100%;
+  margin: 0 0 18px;
+  border-radius: 24px;
+  overflow: hidden;
+}
+.page-interview .iv-collaboration-banner img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+@media (max-width: 600px) {
+  .page-interview .iv-collaboration-banner { border-radius: 18px; }
+}
