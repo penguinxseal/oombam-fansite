@@ -3216,7 +3216,7 @@
             <div class="feat011-panel feat013-panel"><h4>Beyond Language · Interview Analytics (last 30 days)</h4><div class="obs-admin-stats feat011-stats feat013-stats"><div><span>Page Views</span><strong data-iv-views>—</strong></div><div><span>Unique Members</span><strong data-iv-members>—</strong></div><div><span>Guest Visits</span><strong data-iv-guests>—</strong></div><div><span>Video Opens</span><strong data-iv-videos>—</strong></div></div><h4>Collection engagement</h4><div data-iv-categories></div><h4>Most opened videos</h4><div data-iv-popular></div><p data-iv-status>Loading interview analytics…</p></div><p class="obs-admin-stats-note" role="status">Loading analytics…</p>`;
           const status = content.querySelector(".obs-admin-stats-note");
           const format = n => Number(n ?? 0).toLocaleString();
-          const names = {interview:"More Than Words",home:"Homepage",oom:"Oom",bam:"Bam",community:"Community","just-the-two-of-us":"Just the Two of Us","community-guidelines":"Community Guidelines","submission-guidelines":"Submission Guidelines"};
+          const names = {interview:"Beyond Language",home:"Homepage",oom:"Oom",bam:"Bam",community:"Community","just-the-two-of-us":"Just the Two of Us","community-guidelines":"Community Guidelines","submission-guidelines":"Submission Guidelines"};
           const renderTrends = (days, range) => {
             const holder = content.querySelector("[data-trends]");
             if (!holder) return;
