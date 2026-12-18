@@ -13,7 +13,7 @@
 
 "use strict";
 
-/* MNT-007B-R1 — edit ONLY this configuration to control the seasonal layer.
+/* MNT-007B-R2 — edit ONLY this configuration to control the seasonal layer.
    Explicit Philippine offset: active 18 Dec through 6 Jan, inclusive.
    Set enabled:false for an immediate site-wide switch-off on next load. */
 (() => {
@@ -49,7 +49,7 @@
   const assetBase = new URL("../assets/images/christmas/", source);
   const idleSrc = new URL("BabyBlossom_Christmas_Idle.webp", assetBase).href;
   const danceSrc = new URL("BabyBlossom_Christmas_Dance.webp", assetBase).href;
-  const cssSrc = new URL("../css/christmas.css?v=mnt007br1-snow2", source).href;
+  const cssSrc = new URL("../css/christmas.css?v=mnt007br2a", source).href;
   let boundaryTimer = 0;
   let state = null;
   let dismissed = false;
@@ -78,13 +78,30 @@
     // cover the viewport, rather than putting the mobile subset at one edge.
     for (let i=0; i<CONFIG.snowCount; i++) {
       const flake = node("span", "ob-christmas-snow__flake");
+      // Three six-arm crystal variants, inline SVG (no extra downloads).
+      const ns = "http://www.w3.org/2000/svg";
+      const svg = document.createElementNS(ns,"svg");
+      svg.setAttribute("viewBox","0 0 24 24");
+      svg.setAttribute("fill","none");
+      svg.setAttribute("stroke","currentColor");
+      svg.setAttribute("stroke-width","1.7");
+      svg.setAttribute("stroke-linecap","round");
+      svg.setAttribute("stroke-linejoin","round");
+      const patterns = ["M12 12V2 M8 5l4 4 4-4", "M12 12V2 M8 4l4 4 4-4 M9 8l3 3 3-3", "M12 12V2 M9 3l3 3 3-3 M8 7l4 3 4-3"];
+      for (let arm=0;arm<6;arm++) {
+        const path=document.createElementNS(ns,"path");
+        path.setAttribute("d",patterns[i%3]);
+        path.setAttribute("transform",`rotate(${arm*60} 12 12)`);
+        svg.append(path);
+      }
+      flake.append(svg);
       const x = 2 + ((i * .61803398875 + .071) % 1) * 96;
       const seconds = 9 + (i * 7 % 8);
       const delay = -seconds * ((i * .38196601125 + .17) % 1);
       flake.style.setProperty("--ob-snow-x", `${x.toFixed(2)}%`);
-      flake.style.setProperty("--ob-snow-size", `${3 + (i * 7 % 5)}px`);
-      flake.style.setProperty("--ob-snow-size-tablet", `${3 + (i * 5 % 4)}px`);
-      flake.style.setProperty("--ob-snow-size-mobile", `${2 + (i * 5 % 4)}px`);
+      flake.style.setProperty("--ob-snow-size", `${7 + (i * 7 % 6)}px`);
+      flake.style.setProperty("--ob-snow-size-tablet", `${6 + (i * 5 % 6)}px`);
+      flake.style.setProperty("--ob-snow-size-mobile", `${5 + (i * 5 % 5 + i % 5)}px`);
       flake.style.setProperty("--ob-snow-time", `${seconds}s`);
       flake.style.setProperty("--ob-snow-delay", `${delay.toFixed(3)}s`);
       flake.style.setProperty("--ob-snow-drift", `${(i%2 ? -1 : 1) * (12 + i * 11 % 27)}px`);
@@ -124,7 +141,8 @@
           s.positioned.push(target);
         }
         const trim = node("span", `ob-christmas-trim ob-christmas-trim--${part}`, {"aria-hidden":"true"});
-        target.append(trim);
+        if (part === "footer") target.prepend(trim);
+        else target.append(trim);
         s.trims.push(trim);
       }
       s.snow = makeSnow();
