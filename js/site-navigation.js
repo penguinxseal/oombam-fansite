@@ -98,3 +98,18 @@
   render(desktop, false);
   render(mobile, true);
 })();
+
+// MNT-007B: centralized seasonal entry point. Navigation above is unchanged.
+(() => {
+  if (!document.body.classList.contains("ob-global") ||
+      !document.getElementById("siteHeader") ||
+      !document.querySelector(".ob-site-footer") ||
+      document.getElementById("ob-christmas-loader")) return;
+  const source = document.currentScript?.src;
+  if (!source) return;
+  const script = document.createElement("script");
+  script.id = "ob-christmas-loader";
+  script.src = new URL("christmas.js?v=mnt007b", source).href;
+  script.async = true;
+  document.head.append(script);
+})();
