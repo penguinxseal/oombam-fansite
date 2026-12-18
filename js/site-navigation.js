@@ -99,7 +99,7 @@
   render(mobile, true);
 })();
 
-// MNT-007B: centralized seasonal entry point. Navigation above is unchanged.
+// MNT-007B-R1: centralized seasonal entry point. Navigation above is unchanged.
 (() => {
   if (!document.body.classList.contains("ob-global") ||
       !document.getElementById("siteHeader") ||
@@ -109,7 +109,7 @@
   if (!source) return;
   const script = document.createElement("script");
   script.id = "ob-christmas-loader";
-  script.src = new URL("christmas.js?v=mnt007b", source).href;
+  script.src = new URL("christmas.js?v=mnt007br1-snow2", source).href;
   script.async = true;
   document.head.append(script);
 })();
